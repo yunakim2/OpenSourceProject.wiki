@@ -10,6 +10,8 @@ refactor : 코드 리팩토링
 
 delete : 기능 삭제
 
+data : 데이터 추가
+
 ```
 [xxx] : 제목 자세히 (github issue 번호)
 
